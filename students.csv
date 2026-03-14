@@ -1,0 +1,101 @@
+StudentID,FullName,Gender,DOB,Major,GPA
+S1000,Student_0,Nữ,2000-09-20,Kinh tế,2.39
+S1001,Student_1,Nam,2001-09-19,Điện,3.76
+S1002,Student_2,Nam,2000-04-01,Kinh tế,3.96
+S1003,Student_3,Nam,2000-11-18,Xây dựng,2.18
+S1004,Student_4,Nam,2001-11-19,Xây dựng,3.28
+S1005,Student_5,Nam,2001-10-10,Kinh tế,2.81
+S1006,Student_6,Nam,2002-02-18,Kiến trúc,3.17
+S1007,Student_7,Nam,2000-05-23,Điện,2.42
+S1008,Student_8,Nam,2001-02-02,Kiến trúc,3.4
+S1009,Student_9,Nam,2002-08-11,CNTT,3.02
+S1010,Student_10,Nữ,2000-11-23,Kinh tế,3.57
+S1011,Student_11,Nam,2000-12-17,Kinh tế,2.31
+S1012,Student_12,Nam,2000-09-04,Kinh tế,3.4
+S1013,Student_13,Nữ,2001-06-22,Kiến trúc,1.54
+S1014,Student_14,Nữ,2000-10-27,Xây dựng,1.9
+S1015,Student_15,Nam,2001-11-09,Kinh tế,1.81
+S1016,Student_16,Nữ,2001-09-28,CNTT,1.83
+S1017,Student_17,Nam,2000-12-17,Xây dựng,3.04
+S1018,Student_18,Nam,2001-08-22,CNTT,3.93
+S1019,Student_19,Nam,2000-05-22,CNTT,3.48
+S1020,Student_20,Nam,2002-01-28,CNTT,1.62
+S1021,Student_21,Nam,2000-07-01,Kiến trúc,3.77
+S1022,Student_22,Nữ,2000-05-09,Kiến trúc,2.84
+S1023,Student_23,Nữ,2001-05-22,Xây dựng,2.69
+S1024,Student_24,Nam,2001-07-20,Kiến trúc,2.91
+S1025,Student_25,Nữ,2000-10-25,CNTT,3.04
+S1026,Student_26,Nữ,2001-09-19,Kiến trúc,3.11
+S1027,Student_27,Nữ,2002-06-23,Điện,1.62
+S1028,Student_28,Nam,2000-05-26,Xây dựng,2.33
+S1029,Student_29,Nam,2001-04-03,Điện,3.89
+S1030,Student_30,Nữ,2001-02-03,Điện,1.68
+S1031,Student_31,Nữ,2000-06-24,Xây dựng,3.91
+S1032,Student_32,Nam,2001-11-30,Xây dựng,1.71
+S1033,Student_33,Nam,2002-03-29,Kinh tế,3.93
+S1034,Student_34,Nữ,2000-05-14,Kinh tế,2.81
+S1035,Student_35,Nữ,2000-12-07,Kiến trúc,2.09
+S1036,Student_36,Nam,2001-04-29,Điện,3.18
+S1037,Student_37,Nam,2000-01-14,CNTT,2.24
+S1038,Student_38,Nam,2001-08-01,Xây dựng,2.84
+S1039,Student_39,Nam,2001-01-07,Kiến trúc,3.42
+S1040,Student_40,Nữ,2000-02-06,Điện,3.96
+S1041,Student_41,Nữ,2000-10-09,Kiến trúc,3.78
+S1042,Student_42,Nam,2001-10-17,Kiến trúc,2.47
+S1043,Student_43,Nữ,2002-09-21,Kiến trúc,2.04
+S1044,Student_44,Nam,2000-03-10,Điện,2.5
+S1045,Student_45,Nữ,2000-12-29,CNTT,2.81
+S1046,Student_46,Nữ,2000-05-13,Kinh tế,1.64
+S1047,Student_47,Nam,2001-02-10,Kinh tế,2.19
+S1048,Student_48,Nam,2001-07-03,Xây dựng,2.27
+S1049,Student_49,Nữ,2000-04-17,Kiến trúc,1.7
+S1050,Student_50,Nữ,2002-04-12,Kinh tế,1.8
+S1051,Student_51,Nữ,2000-12-23,Xây dựng,3.54
+S1052,Student_52,Nam,2001-10-01,Xây dựng,2.4
+S1053,Student_53,Nữ,2001-09-13,Xây dựng,3.6
+S1054,Student_54,Nam,2000-02-16,Điện,1.8
+S1055,Student_55,Nữ,2000-02-12,Kinh tế,2.59
+S1056,Student_56,Nữ,2002-05-07,Kinh tế,2.01
+S1057,Student_57,Nữ,2002-01-18,Kinh tế,3.74
+S1058,Student_58,Nam,2000-08-06,CNTT,3.6
+S1059,Student_59,Nữ,2000-12-07,Điện,3.53
+S1060,Student_60,Nam,2000-10-18,Xây dựng,1.9
+S1061,Student_61,Nữ,2000-07-23,Kiến trúc,2.03
+S1062,Student_62,Nữ,2002-04-15,CNTT,1.65
+S1063,Student_63,Nam,2001-07-27,Kinh tế,1.57
+S1064,Student_64,Nữ,2001-12-19,CNTT,1.92
+S1065,Student_65,Nam,2000-01-28,Kinh tế,2.1
+S1066,Student_66,Nữ,2000-04-11,CNTT,2.55
+S1067,Student_67,Nam,2001-06-20,Xây dựng,2.89
+S1068,Student_68,Nam,2000-09-26,Kinh tế,2.58
+S1069,Student_69,Nam,2000-04-22,Kiến trúc,3.83
+S1070,Student_70,Nam,2001-01-01,Điện,3.34
+S1071,Student_71,Nam,2000-06-21,Xây dựng,1.5
+S1072,Student_72,Nam,2002-07-17,CNTT,3.52
+S1073,Student_73,Nam,2000-04-16,Điện,3.24
+S1074,Student_74,Nữ,2002-09-21,Kinh tế,2.48
+S1075,Student_75,Nữ,2001-09-14,Kinh tế,3.86
+S1076,Student_76,Nam,2002-07-12,CNTT,3.95
+S1077,Student_77,Nam,2001-04-05,CNTT,2.16
+S1078,Student_78,Nam,2001-10-27,Kiến trúc,3.5
+S1079,Student_79,Nam,2002-08-01,Xây dựng,3.69
+S1080,Student_80,Nữ,2002-07-10,Điện,2.35
+S1081,Student_81,Nam,2002-02-14,Xây dựng,3.53
+S1082,Student_82,Nữ,2002-06-29,Điện,1.65
+S1083,Student_83,Nam,2002-09-17,CNTT,3.93
+S1084,Student_84,Nữ,2001-03-28,CNTT,2.53
+S1085,Student_85,Nam,2000-07-11,Điện,2.65
+S1086,Student_86,Nữ,2002-09-24,Điện,1.81
+S1087,Student_87,Nam,2002-03-11,Kinh tế,3.75
+S1088,Student_88,Nữ,2001-09-26,Kiến trúc,2.48
+S1089,Student_89,Nam,2001-09-04,Điện,1.99
+S1090,Student_90,Nữ,2002-03-09,Kinh tế,3.99
+S1091,Student_91,Nữ,2002-04-28,Xây dựng,2.6
+S1092,Student_92,Nữ,2001-05-07,Xây dựng,2.73
+S1093,Student_93,Nữ,2002-08-07,Xây dựng,3.13
+S1094,Student_94,Nữ,2002-04-05,Kiến trúc,3.09
+S1095,Student_95,Nam,2002-04-26,Điện,1.64
+S1096,Student_96,Nữ,2000-07-21,CNTT,2.2
+S1097,Student_97,Nữ,2000-02-21,Điện,3.99
+S1098,Student_98,Nam,2000-02-19,Kiến trúc,3.42
+S1099,Student_99,Nam,2001-06-23,Kinh tế,2.57
